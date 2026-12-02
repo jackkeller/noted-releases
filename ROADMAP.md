@@ -8,19 +8,23 @@ Have a bug or an idea? [Open an issue](../../issues/new/choose).
 
 ## Now
 
-- Post-launch stability and polish for 0.2.x
+- Post-launch stability and polish for 0.3.x
 
 ## Next
 
-- "Report an Issue" in the app's Help menu, prefilled with your version
+- A publish action for blog projects, driven by frontmatter
 
 ## Under consideration
 
-- A publish action for blog projects, driven by frontmatter
-- Project templates: plain notes, blog or site, long-form writing
+- A distraction-free zen tier on top of focus mode
+- A terminal option to close a tab when its shell exits cleanly
 
 ## Shipped
 
+- **0.3.0** (2026-12-02): managed projects quietly fetch and fast-forward, so a
+  project pushed from one Mac is already current when opened on another; a template
+  gallery in New Project (Empty, Writing, Blog / site, Long-form / manuscript); and
+  Help ▸ Report an Issue… with your version prefilled, as a plain email draft.
 - **0.2.2** (2026-11-20): paper texture across the app shell (a theme property, so
   custom themes can set it too), theme-tinted title bar, a soft window bevel, and the
   new Paper theme.
