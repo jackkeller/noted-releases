@@ -448,7 +448,8 @@
             "afterCommit"
           ],
           "default": "off"
-        }
+        },
+        "autoFetch": { "type": "boolean", "default": true, "description": "Managed mode: quietly fetch on open, app activation and every few minutes, and fast-forward when trivially safe (GIT-17)." }
       },
       "additionalProperties": false
     },

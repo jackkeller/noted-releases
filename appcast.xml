@@ -3,6 +3,15 @@
   <channel>
     <title>Noted</title>
     <item>
+      <title>Noted 0.3.0</title>
+      <pubDate>Wed, 02 Dec 2026 17:22:42 -0600</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Projects that stay current, and more ways to start one.</p><ul><li>Managed projects now quietly fetch on open, on returning to the app, and every few minutes, and fast-forward when it&#x27;s safe, so a project you pushed from one Mac is already current when you open it on another. Anything riskier still waits for Sync, and the behind-counter in the status bar is now always honest</li><li>New Project grew a template gallery: Empty (the default), Writing, Blog / site with front-matter conventions and post skills for Claude, and Long-form / manuscript with a chapter scaffold and continuity rules. A template is just files; any project can grow into any other kind later</li><li>Help ▸ Report an Issue… opens a prefilled email with your version info. Nothing is sent or collected; it&#x27;s a draft in your own mail app</li></ul>]]></description>
+      <enclosure url="https://github.com/jackkeller/noted-releases/releases/download/v0.3.0/Noted-0.3.0.dmg" type="application/octet-stream" sparkle:edSignature="Aa413n3gtI0PXSPQDcg0pnCXJLBQ54myPdneUNNBp7JVqvF4Xpma0BDES75z/+GbKG3DF3AB/Rk45ZJtknOHCA==" length="11622879"/>
+    </item>
+    <item>
       <title>Noted 0.2.2</title>
       <pubDate>Fri, 20 Nov 2026 22:21:46 -0600</pubDate>
       <sparkle:version>52</sparkle:version>
